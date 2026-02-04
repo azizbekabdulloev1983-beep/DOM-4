@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+      <script src="./script.js" defer></script>
+</head>
+<body>
+        <div class="f-block"><h1>Checkout</h1>
+        <h3>€ 300,000</h3>
+        <div class="block-head">
+            <h4>Saved Cards</h4>
+            
+            <button class="addBtn">
+                <ion-icon style="font-size: 20px;" name="add-outline"></ion-icon>
+               <span class="gg"> Add New </span></button>
+        </div>
+        <div class="cards"></div>
+    </div>
+<div class="s-block">
+    <h1>Add new card</h1>
+    <div class="from">
+        <h3>Enter details</h3>
+        <form action="#">
+           <label> Name
+            <input type="text" placeholder="Cardholder Name" maxlength="50" required>
+           </label>
+           <label> Card Number <img src="" alt="" class="card-logo">
+            <div class="card-type-select-wrapper">
+                <button type="button" class="card-type-toggle">Select Card Type ▼</button>
+                <div class="card-type-selector hidden">
+                    <button type="button" class="type-btn" data-type="visa">Visa</button>
+                    <button type="button" class="type-btn" data-type="mastercard">Mastercard</button>
+                    <button type="button" class="type-btn" data-type="amex">Amex</button>
+                    <button type="button" class="type-btn" data-type="discover">Discover</button>
+                </div>
+            </div>
+            <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" class="card-input" required >
+          
+           </label>
+          <label> Expiry Date
+           <input type="text" placeholder="MM/YY" maxlength="5" class="expiry-input" required>
+           </label>
+            <label> CVV
+                <input type="text" placeholder="CVV" maxlength="3" class="cvv-input" required>
+            </label>
+            <button type="submit">Create</button>
+        </form>
+    </div>
+</div>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
